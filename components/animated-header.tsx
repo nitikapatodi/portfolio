@@ -43,25 +43,25 @@ export function AnimatedHeader({ scrolled: scrolledProp }: AnimatedHeaderProps) 
         scrolled ? "bg-[#F4F3EE]/95 backdrop-blur-md" : "bg-[#F4F3EE]"
       }`}
     >
-      <div className="flex items-center justify-between gap-4 px-6 sm:px-10 md:px-14 py-5">
-        <Link href="/" className="group inline-flex items-center gap-2.5 shrink-0">
+      <div className="flex items-center justify-between gap-3 px-4 sm:px-10 md:px-14 py-4 sm:py-5">
+        <Link href="/" className="group inline-flex items-center gap-2 shrink-0">
           <span
-            className="inline-block w-[9px] h-[9px] bg-[#FF3B00] transition-transform duration-200 group-hover:scale-125"
+            className="inline-block w-[8px] h-[8px] sm:w-[9px] sm:h-[9px] bg-[#FF3B00] transition-transform duration-200 group-hover:scale-125"
             aria-hidden="true"
           />
-          <span className="font-display font-bold tracking-[0.04em] text-[#0E0E0E] text-[15px] uppercase">
+          <span className="font-display font-bold tracking-[0.04em] text-[#0E0E0E] text-[13px] sm:text-[15px] uppercase whitespace-nowrap">
             Nitika Patodi
           </span>
         </Link>
 
-        <nav aria-label="Primary" className="flex items-center gap-4 sm:gap-7 md:gap-9">
+        <nav aria-label="Primary" className="flex items-center gap-3 sm:gap-7 md:gap-9">
           {navItems.map((item) => {
             const active = isActive(item.href)
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative pb-1 font-mono font-normal text-[11px] tracking-[0.08em] uppercase border-b-2 transition-colors ${
+                className={`relative pb-1 font-mono font-normal text-[10px] sm:text-[11px] tracking-[0.06em] sm:tracking-[0.08em] uppercase border-b-2 transition-colors whitespace-nowrap ${
                   active
                     ? "text-[#0E0E0E] border-[#FF3B00]"
                     : "text-[#0E0E0E]/75 border-transparent hover:text-[#0E0E0E] hover:border-[#FF3B00]"

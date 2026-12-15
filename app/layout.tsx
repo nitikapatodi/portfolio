@@ -1,5 +1,5 @@
 import type React from "react"
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Inter_Tight, Instrument_Serif, Inter, Space_Mono } from "next/font/google"
 import "./globals.css"
 import { PageTransition } from "@/components/page-transition"
@@ -34,6 +34,12 @@ const spaceMono = Space_Mono({
   variable: "--font-mono",
   display: "swap",
 })
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+}
 
 export const metadata: Metadata = {
   title: "Nitika Patodi - Creative Designer",

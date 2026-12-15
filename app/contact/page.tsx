@@ -54,7 +54,7 @@ export default function ContactPage() {
           <div className="p-[clamp(36px,5vw,64px)] flex flex-col justify-between gap-12">
             <div>
               <p className="micro-meta text-[#FF3B00] mb-4">04 / CONTACT</p>
-              <h1 className="font-display font-bold uppercase text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] tracking-[-0.03em] leading-[0.92] text-[#0E0E0E] mb-8">
+              <h1 className="font-display font-bold uppercase text-[clamp(38px,8vw,88px)] tracking-[-0.03em] leading-[0.92] text-[#0E0E0E] mb-8">
                 <MaskedReveal>GOT AN IDEA?</MaskedReveal>
                 <MaskedReveal>
                   LET&apos;S MAKE IT{" "}

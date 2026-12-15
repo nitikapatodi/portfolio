@@ -122,7 +122,7 @@ export default function ProjectDetail() {
           {/* Left 35%: Sticky Title, Italic Subtitle & Metadata Ledger */}
           <aside className="case-study-left flex flex-col gap-8">
             <div>
-              <h1 className="font-display font-bold uppercase text-4xl sm:text-5xl lg:text-[3.25rem] tracking-[-0.03em] leading-[0.94] text-[#0E0E0E]">
+              <h1 className="font-display font-bold uppercase text-[clamp(34px,5.5vw,52px)] tracking-[-0.03em] leading-[0.94] text-[#0E0E0E]">
                 <MaskedReveal>{meta.title}</MaskedReveal>
               </h1>
               {project.tagline && (
@@ -133,14 +133,14 @@ export default function ProjectDetail() {
             </div>
 
             {ledgerRows.length > 0 && (
-              <dl className="border-t border-[#0E0E0E]/15">
+              <dl className="grid grid-cols-2 lg:grid-cols-1 gap-x-6 border-t border-[#0E0E0E]/15">
                 {ledgerRows.map((row) => (
                   <div
                     key={row.label}
-                    className="flex items-baseline justify-between gap-4 py-3.5 border-b border-[#0E0E0E]/15"
+                    className="flex flex-col lg:flex-row lg:items-baseline lg:justify-between gap-1 lg:gap-4 py-3.5 border-b border-[#0E0E0E]/15"
                   >
                     <dt className="micro-meta text-[#0E0E0E]/55">{row.label}</dt>
-                    <dd className="font-sans text-sm font-medium text-right text-[#0E0E0E]">
+                    <dd className="font-sans text-sm font-medium lg:text-right text-[#0E0E0E]">
                       {row.value}
                     </dd>
                   </div>

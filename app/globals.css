@@ -50,13 +50,18 @@
     font-size: 16px;
     line-height: 1.55;
     font-feature-settings: "rlig" 1, "calt" 1;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 }
 
 html {
   scroll-behavior: smooth;
   background-color: var(--paper);
+  overflow-x: clip;
+}
+
+footer {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 /* Custom scrollbar - Neo-Swiss */
@@ -453,6 +458,7 @@ h6 {
   display: grid;
   grid-template-columns: 65% 35%;
   min-height: calc(100vh - 120px);
+  min-height: calc(100svh - 120px);
   border-bottom: 1px solid var(--line);
 }
 
@@ -460,6 +466,122 @@ h6 {
   border-left: 1px solid var(--line);
   display: flex;
   flex-direction: column;
+}
+
+/* ── IPAD LANDSCAPE (max-width: 1024px) ── */
+@media (max-width: 1024px) {
+  .hero-grid,
+  .grid-row,
+  .contact-split {
+    grid-template-columns: 60% 40%;
+  }
+  .monograph-row,
+  .about-section,
+  .case-study-split,
+  .inverted-footer-inner {
+    grid-template-columns: 40% 60%;
+  }
+  .hero-left-cell,
+  .about-left,
+  .case-study-left,
+  .case-study-right,
+  .row-info,
+  .row-media-cell {
+    padding: clamp(24px, 4vw, 44px);
+  }
+}
+
+/* ── IPAD PORTRAIT & MOBILE (max-width: 860px) ── */
+@media (max-width: 860px) {
+  .hero-grid,
+  .grid-row,
+  .monograph-row,
+  .about-section,
+  .case-study-split,
+  .contact-split,
+  .inverted-footer-inner {
+    grid-template-columns: 1fr;
+  }
+  .right-col,
+  .row-media-cell,
+  .about-right,
+  .case-study-right,
+  .contact-right {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+  .row-media-cell {
+    padding: 24px clamp(20px, 4vw, 40px) 36px;
+  }
+  .row-arrow {
+    opacity: 1;
+    transform: none;
+  }
+  .case-study-left {
+    position: static;
+  }
+  .capabilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .inverted-footer-right {
+    border-left: none;
+    border-top: 1px solid rgba(244, 243, 238, 0.18);
+  }
+  .hero-right-top,
+  .hero-right-bottom {
+    padding: 28px clamp(20px, 4vw, 40px);
+  }
+}
+
+/* ── MOBILE (max-width: 600px) ── */
+@media (max-width: 600px) {
+  .monochrome-grid {
+    grid-template-columns: 1fr;
+  }
+  .micro-meta {
+    font-size: 10px;
+    letter-spacing: 0.06em;
+  }
+  .row-info {
+    padding: 24px 20px;
+    gap: 20px;
+    min-height: 48px;
+  }
+  .footer-crane-glide {
+    top: 10px;
+    animation-duration: 14s;
+  }
+}
+
+/* ── AMBIENT CRANES MOBILE SIMPLIFICATION (max-width: 768px) ── */
+@media (max-width: 768px) {
+  .ambient-crane:nth-child(n+4) {
+    display: none;
+  }
+  .ambient-crane {
+    opacity: 0.14 !important;
+  }
+  .ambient-crane svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* ── TOUCH DEVICES: DISABLE HOVER-ONLY TRANSFORMS & CURSOR ── */
+@media (hover: none), (pointer: coarse) {
+  #cursorCrane {
+    display: none !important;
+  }
+  .roll-trigger:hover .roll-text-primary,
+  .roll-trigger:hover .roll-text-clone {
+    transform: none !important;
+  }
+  .portrait-wipe-img {
+    filter: none !important;
+  }
+  .portrait-frame:hover .portrait-wipe-img {
+    transform: none !important;
+  }
 }
 
 /* ── UNIFIED CASE STUDY TEMPLATE (35% / 65% LOCKED AXIS) ── */
