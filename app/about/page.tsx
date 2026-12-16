@@ -230,6 +230,16 @@ export default function AboutPage() {
                       About
                     </Link>
                   </li>
+                  <li>
+                    <a
+                      href="/Nitika-Patodi-Resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#F4F3EE]/85 hover:text-[#FF3B00] transition-colors"
+                    >
+                      Resume ↗
+                    </a>
+                  </li>
                 </ul>
               </div>
 

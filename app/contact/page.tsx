@@ -127,6 +127,16 @@ export default function ContactPage() {
                     <span>Instagram ↗</span>
                   </a>
                 </li>
+                <li>
+                  <a
+                    href="/Nitika-Patodi-Resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[#0E0E0E] hover:text-[#FF3B00] transition-colors"
+                  >
+                    <span>Resume ↗</span>
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

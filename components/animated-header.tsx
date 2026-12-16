@@ -72,6 +72,15 @@ export function AnimatedHeader({ scrolled: scrolledProp }: AnimatedHeaderProps) 
               </Link>
             )
           })}
+          <a
+            href="/Nitika-Patodi-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative pb-1 font-mono font-normal text-[10px] sm:text-[11px] tracking-[0.06em] sm:tracking-[0.08em] uppercase border-b-2 border-transparent text-[#0E0E0E]/75 hover:text-[#0E0E0E] hover:border-[#FF3B00] transition-colors whitespace-nowrap"
+          >
+            <span className="hidden sm:inline text-[#FF3B00] mr-1">05</span>
+            RESUME ↗
+          </a>
         </nav>
       </div>
     </header>
